@@ -1,1 +1,9 @@
-Welcome to the DMPreferencesWindow wiki!
+# Types
+
+  - [PreferencePaneIdentifier](./PreferencePaneIdentifier)
+  - [PreferencesWindowController](./PreferencesWindowController)
+
+# Protocols
+
+  - [PreferencePane](./PreferencePane)
+  - [ToolbarItemImageProvider](./ToolbarItemImageProvider)
